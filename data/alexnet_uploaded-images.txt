@@ -1,0 +1,77 @@
+Command Line Arguments:
+     dir = uploaded_images/ 
+    arch = alexnet 
+ dogfile = dognames.txt
+
+Pet Image Label Dictionary has 4 key-value pairs.
+Below are 4 of them:
+ 1 key:                     object.jpg  label:                           
+ 2 key:                     animal.jpg  label:                           
+ 3 key:                      dog_2.jpg  label:                        dog
+ 4 key:                      dog_1.jpg  label:                        dog
+
+     MATCH:
+
+                    object.jpg: 
+Real:                              Classifier: indri, indris, indri indri, indri brevicaudatus
+
+                    animal.jpg: 
+Real:                              Classifier:                         badger
+
+ NOT A MATCH:
+
+                     dog_2.jpg: 
+Real:                        dog   Classifier:           basset, basset hound
+
+                     dog_1.jpg: 
+Real:                        dog   Classifier:        otterhound, otter hound
+
+# Total Images 4 # Matches: 2 # NOT Matches: 2
+
+     MATCH:
+
+                    object.jpg: 
+Real:                              Classifier: indri, indris, indri indri, indri brevicaudatus  
+PetLabelDog: 0  ClassLabelDog: 0
+
+                    animal.jpg: 
+Real:                              Classifier:                         badger  
+PetLabelDog: 0  ClassLabelDog: 0
+
+ NOT A MATCH:
+
+                     dog_2.jpg: 
+Real:                        dog   Classifier:           basset, basset hound  
+PetLabelDog: 1  ClassLabelDog: 1
+
+                     dog_1.jpg: 
+Real:                        dog   Classifier:        otterhound, otter hound  
+PetLabelDog: 1  ClassLabelDog: 1
+
+# Total Images 4 # Matches: 2 # NOT Matches: 2
+
+ ** Statistics from calculates_results_stats() function:
+N Images:  4  N Dog Images:  2  N NotDog Images:  2 
+Pct Corr dog: 100.0 Pct Corr NOTdog: 100.0  Pct Corr Breed:   0.0
+
+ ** Check Statistics - calculated from this function as a check:
+N Images:  4  N Dog Images:  2  N NotDog Images:  2 
+Pct Corr dog: 100.0 Pct Corr NOTdog: 100.0  Pct Corr Breed:   0.0
+
+
+*** Results Summary for CNN Model Architecture: ALEXNET ***
+N Images            :   4
+N Dog Images        :   2
+N Not-Dog Images    :   2
+
+% Correct Results:
+Correct Dogs        : 100.0%
+Correct Breeds      :   0.0%
+Correct Not-Dogs    : 100.0%
+Label Matches       :  50.0%
+
+Incorrectly Classified Dog Breeds:
+Pet Label:                  dog  Classifier Label:           basset, basset hound
+Pet Label:                  dog  Classifier Label:        otterhound, otter hound
+
+** Total Elapsed Runtime: 0:0:0
